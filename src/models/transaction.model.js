@@ -36,3 +36,5 @@ const transactionSchema = new mongoose.Schema({
     unique: true
   }
 }, {timestamps: true});
+
+export const TransactionModel = mongoose.model('Transaction', transactionSchema)
