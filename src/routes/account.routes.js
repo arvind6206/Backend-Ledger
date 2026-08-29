@@ -1,5 +1,9 @@
 import {Router} from 'express'
+import authMiddleware from '../middleware/auth.middleware.js'
+import { createAccountController } from '../controllers/account.controller.js'
 
 const router = Router()
+
+router.post('/', authMiddleware, createAccountController)
 
 export default router

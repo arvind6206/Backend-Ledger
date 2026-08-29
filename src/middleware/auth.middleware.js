@@ -1,5 +1,5 @@
-import jwt from 'jsomwebtoken'
-import { UserModel } from '../models/user.model'
+import jwt from 'jsonwebtoken'
+import { UserModel } from '../models/user.model.js'
 
 async function authMiddleware(req, res, next){
     const token = req.cookies.token || req.heaaders.authorization?.split(" ")[1]
@@ -22,3 +22,5 @@ async function authMiddleware(req, res, next){
         })
     }
 }
+
+export default authMiddleware
