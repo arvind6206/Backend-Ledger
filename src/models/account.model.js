@@ -1,5 +1,5 @@
 import mongoose from 'mongoose'
-import { LedgerModel } from './ledger.model'
+import { LedgerModel } from './ledger.model.js'
 
 const accountSchema = new mongoose.Schema({
     userId: {
