@@ -6,4 +6,4 @@ const transactionRoutes = Router()
 
 transactionRoutes.post('/', authMiddleware), createTransaction
 
-export default router;
+export default transactionRoutes;
